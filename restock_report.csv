@@ -1,0 +1,4 @@
+Item Name,Current Quantity,Threshold,Priority,Suggested Reorder
+Rice,10,50,Critical,40
+Oil,5,20,Critical,15
+Milk Powder,2,10,Critical,8
